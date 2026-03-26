@@ -35,7 +35,7 @@ body::before {
   inset: 0;
   background:
     linear-gradient(180deg, rgba(2, 4, 9, 0.72), rgba(5, 10, 22, 0.68)),
-    url("/backgrounds/clouds.png") center center / cover no-repeat;
+    url("/backgrounds/bg.png") center center / cover no-repeat;
   transform: scale(1.01);
   filter: saturate(0.82) brightness(0.42);
   z-index: -2;
@@ -70,7 +70,7 @@ button {
   padding: 20px;
   background:
     linear-gradient(180deg, rgba(4, 6, 12, 0.54), rgba(4, 6, 12, 0.62)),
-    url("/backgrounds/clouds.png") center center / cover no-repeat fixed;
+    url("/backgrounds/bg.png") center center / cover no-repeat fixed;
 }
 
 .panel,

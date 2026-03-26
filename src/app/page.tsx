@@ -130,8 +130,8 @@ function ThumbnailCanvas({
 export default function Home() {
   const [mode, setMode] = useState<"manual" | "json">("manual");
   const [manual, setManual] = useState<InputItem>({
-    title: "",
-    author: "",
+    title: "I'm Building a Browser for Reverse Engineers",
+    author: "Veritas",
     style: "green",
   });
   const [jsonText, setJsonText] = useState(SAMPLE_JSON);
